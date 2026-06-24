@@ -1,0 +1,6 @@
+Hello World
+This is a sample text file.
+It contains multiple lines of English text.
+We can translate this file to Chinese using translate-shell.
+The weather is nice today.
+I love programming.
